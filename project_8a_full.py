@@ -59,3 +59,4 @@ def predict_today(values):
     row = pd.DataFrame([values], columns=X.columns)
     kwh = float(model.predict(scaler.transform(row), verbose=0)[0][0])
     return f"About {kwh:.0f} units today, about Rs {kwh * 7:.0f}"
+    
