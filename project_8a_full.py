@@ -9,6 +9,7 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, r2_score
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
+RATE = 7 #Rs per unit: teaching figure,not a real tariff
 
 FEATURES = ["temperature_c", "household_size", "ac_hours",
             "fans_on", "weekend", "appliance_score"]
